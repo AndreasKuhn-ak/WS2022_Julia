@@ -88,6 +88,7 @@ The learning resource aims to enable learners to:
 
 ## Instructional design
 The Jupyter notebooks contain four different types of cells: 
+
 - General explanations
 - Executable code examples
 - Exercises
